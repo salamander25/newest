@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sol Solar National Recruiting Division – Building America’s Largest Solar Sales Force</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Sol Solar National Recruiting Division – Building America’s Largest Solar Sales Force. Nationwide recruiting for solar reps, door-to-door pros, and deal partners led by CEO Salvador Castillo."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Lora:wght@400;500;600&family=Raleway:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-soft: #f0d889;
+      --black: #000000;
+      --carbon: #2b2b2b;
+      --dark: #111111;
+      --light: #f5f5f5;
+      --white: #ffffff;
+      --danger: #e64b3b;
+      --radius-lg: 18px;
+      --radius-xl: 28px;
+      --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.35);
+      --shadow-sm: 0 10px 24px rgba(0, 0, 0, 0.3);
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Lora", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #222222 0%, #000000 60%);
+      color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.92),
+        rgba(0, 0, 0, 0.86),
+        rgba(0, 0, 0, 0.6)
+      );
+      border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 0;
+      gap: 1rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(212, 175, 55, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 30% 10%, #ffffff, #f0d889, #b68e20);
+      box-shadow: 0 0 30px rgba(212, 175, 55, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo-mark::before {
+      content: "SS";
+      font-family: "Raleway", sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      color: #000;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .logo-sub {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      font-family: "Raleway", sans-serif;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.75);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.35rem;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+      border-radius: 999px;
+      transition: width 0.2s ease-out;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.55rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-family: "Raleway", sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease-out;
+      white-space: nowrap;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      color: #000;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 32px rgba(0, 0, 0, 0.5);
+      filter: brightness(1.05);
+    }
+
+    .btn-outline {
+      border-color: rgba(212, 175, 55, 0.75);
+      color: var(--gold-soft);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(212, 175, 55, 0.08);
+    }
+
+    .btn-ghost {
+      background: rgba(0, 0, 0, 0.5);
+      border-color: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-sm {
+      padding: 0.4rem 0.95rem;
+      font-size: 0.72rem;
+    }
+
+    /* Hero */
+
+    .hero {
+      position: relative;
+      padding: 3.5rem 0 3rem;
+      overflow: hidden;
+      background: radial-gradient(circle at top, #1c1c1c 0%, #050505 55%, #000000 100%);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 5% 0%, rgba(212, 175, 55, 0.12) 0, transparent 45%),
+        radial-gradient(circle at 95% 10%, rgba(212, 175, 55, 0.2) 0, transparent 50%),
+        radial-gradient(circle at 50% 100%, rgba(212, 175, 55, 0.05) 0, transparent 60%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 2fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-family: "Raleway", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.26em;
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-title {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.1rem, 2.9rem, 3.1rem);
+      line-height: 1.1;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-title span.gold {
+      background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 32px rgba(212, 175, 55, 0.5);
+    }
+
+    .hero-subtitle {
+      font-family: "Lora", serif;
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 1.25rem;
+      max-width: 540px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .badge {
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      padding: 0.3rem 0.8rem;
+      font-family: "Raleway", sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-footnote {
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.66);
+      max-width: 380px;
+    }
+
+    .hero-footnote strong {
+      color: var(--gold-soft);
+      font-weight: 600;
+    }
+
+    .hero-right {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .hero-panel {
+      width: 100%;
+      max-width: 410px;
+      border-radius: var(--radius-xl);
+      background: radial-gradient(circle at top, #262626 0, #050505 55%);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      box-shadow: var(--shadow-soft);
+      padding: 1.6rem 1.4rem 1.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      inset: -30%;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(212, 175, 55, 0.3) 0, transparent 40%),
+        radial-gradient(circle at 80% 120%, rgba(212, 175, 55, 0.1) 0, transparent 45%);
+      opacity: 0.6;
+      pointer-events: none;
+    }
+
+    .hero-panel-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .panel-eyebrow {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 0.4rem;
+    }
+
+    .panel-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.15rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .panel-subtitle {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 1rem;
+    }
+
+    .panel-list {
+      list-style: none;
+      margin-bottom: 1.1rem;
+    }
+
+    .panel-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      margin-bottom: 0.45rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .panel-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      margin-top: 0.28rem;
+    }
+
+    .panel-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .panel-highlight {
+      color: var(--gold-soft);
+      font-family: "Raleway", sans-serif;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+    }
+
+    /* Section generic */
+
+    section {
+      padding: 2.8rem 0 2.7rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .section-header {
+      margin-bottom: 1.8rem;
+      text-align: left;
+    }
+
+    .section-eyebrow {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.26em;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.6rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.72);
+      max-width: 680px;
+    }
+
+    /* Why Join */
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .feature-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      background: radial-gradient(circle at top left, rgba(212, 175, 55, 0.16) 0, #080808 68%);
+      padding: 1.1rem 1rem;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .feature-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.15);
+      border: 1px solid rgba(212, 175, 55, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .feature-title {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.98rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .feature-body {
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* Map Section */
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+      gap: 1.75rem;
+      align-items: flex-start;
+    }
+
+    .map-card {
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(212, 175, 55, 0.26);
+      padding: 1.3rem 1.2rem;
+      background: radial-gradient(circle at top, #242424 0, #050505 60%);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .map-placeholder {
+      border-radius: 18px;
+      border: 1px dashed rgba(212, 175, 55, 0.4);
+      min-height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.72);
+      text-align: center;
+      padding: 1rem;
+      background: radial-gradient(circle at center, rgba(0, 0, 0, 0.7) 0, #050505 65%);
+    }
+
+    .map-lists {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .map-list-block {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 0.85rem 0.95rem;
+      background: rgba(0, 0, 0, 0.65);
+    }
+
+    .map-list-title {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--gold-soft);
+      margin-bottom: 0.35rem;
+    }
+
+    .map-list-body {
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* Training Academy */
+
+    .academy {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.5fr);
+      gap: 1.8rem;
+      align-items: flex-start;
+    }
+
+    .academy-list {
+      list-style: none;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      background: radial-gradient(circle at top left, rgba(212, 175, 55, 0.15) 0, #050505 70%);
+      padding: 1.1rem 1.2rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .academy-list li {
+      display: flex;
+      gap: 0.7rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .academy-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .academy-index {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.72rem;
+      font-family: "Raleway", sans-serif;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    .academy-copy {
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.8);
+      max-width: 420px;
+    }
+
+    /* Join Types */
+
+    .join-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .join-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      background: radial-gradient(circle at top, rgba(212, 175, 55, 0.15) 0, #050505 70%);
+      padding: 1rem 0.95rem 1.05rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .join-eyebrow {
+      font-family: "Raleway", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .join-title {
+      font-family: "Playfair Display", serif;
+      font-size: 1.02rem;
+      margin: 0.1rem 0 0.3rem;
+    }
+
+    .join-body {
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    /* Testimonials */
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .testimonial-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(0, 0, 0, 0.7);
+      padding: 1rem 0.9rem;
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .testimonial-quote {
+      margin-bottom: 0.6rem;
+    }
+
+    .testimonial-name {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: rgba(212, 175, 55, 0.9);
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+      gap: 1.6rem;
+      align-items: center;
+    }
+
+    .about-photo {
+      border-radius: 999px;
+      border: 1px solid rgba(212, 175, 55, 0.8);
+      min-height: 210px;
+      background: radial-gradient(circle at 30% 0%, rgba(255, 255, 255, 0.2) 0, transparent 45%),
+        radial-gradient(circle at bottom, rgba(212, 175, 55, 0.3) 0, #050505 65%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.3rem;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .about-text {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .about-text strong {
+      color: var(--gold-soft);
+    }
+
+    /* Contact / CTA */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .contact-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      background: radial-gradient(circle at top, rgba(212, 175, 55, 0.14) 0, #050505 72%);
+      padding: 1rem 0.95rem 1.1rem;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .contact-title {
+      font-family: "Raleway", sans-serif;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold-soft);
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-body {
+      margin-bottom: 0.7rem;
+    }
+
+    .cta-banner {
+      margin-top: 2rem;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      padding: 1.4rem 1.3rem;
+      background: radial-gradient(circle at top, rgba(212, 175, 55, 0.17) 0, #050505 65%);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .cta-text-main {
+      font-family: "Playfair Display", serif;
+      font-size: 1.2rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .cta-text-sub {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1rem 0 1.4rem;
+      margin-top: 2.2rem;
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    footer .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 960px) {
+      .hero-inner {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-right {
+        justify-content: flex-start;
+      }
+
+      .map-grid,
+      .academy,
+      .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .testimonials {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .join-grid,
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .grid-4,
+      .testimonials,
+      .join-grid,
+      .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero {
+        padding-top: 2.8rem;
+      }
+
+      .hero-panel {
+        max-width: 100%;
+      }
+
+      .cta-banner {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- NAVBAR -->
+    <header>
+      <div class="wrapper">
+        <nav class="nav">
+          <div class="nav-left">
+            <div class="logo-mark" aria-hidden="true"></div>
+            <div class="logo-text">
+              <div class="logo-title">Sol Solar</div>
+              <div class="logo-sub">National Recruiting Division</div>
+            </div>
+          </div>
+
+          <div class="nav-links">
+            <a href="#why">Why Join</a>
+            <a href="#map">Nationwide</a>
+            <a href="#academy">Training</a>
+            <a href="#join">Ways to Join</a>
+            <a href="#about">About Salvador</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div class="nav-cta">
+            <a
+              href="https://calendly.com/salvadorcastillo2020/30m"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost btn-sm"
+            >
+              Schedule Call
+            </a>
+            <a
+              href="#apply"
+              class="btn btn-gold btn-sm"
+            >
+              Apply Now
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="wrapper">
+          <div class="hero-inner">
+            <div class="hero-left">
+              <div class="hero-eyebrow">Sol Solar National Recruiting Division</div>
+              <h1 class="hero-title">
+                <span class="gold">Building America’s Largest Solar Sales Force</span>
+              </h1>
+              <p class="hero-subtitle">
+                Join a national, AI-powered recruiting engine led by Salvador Castillo. Whether you’re a licensed
+                closer, a door-to-door pro, or a deal partner, this is where serious solar money begins.
+              </p>
+
+              <div class="hero-badges">
+                <div class="badge">Nationwide &bull; Remote Friendly</div>
+                <div class="badge">25–50% Commissions</div>
+                <div class="badge">Residential &amp; Commercial</div>
+                <div class="badge">Solar &amp; Robotics Opportunities</div>
+              </div>
+
+              <div class="hero-cta-row">
+                <a href="#apply" class="btn btn-gold">Apply Now</a>
+                <a
+                  href="https://calendly.com/salvadorcastillo2020/30m"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                >
+                  Schedule a Call
+                </a>
+                <a
+                  href="https://wa.me/19495915731"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-ghost"
+                >
+                  Join via WhatsApp
+                </a>
+              </div>
+
+              <p class="hero-footnote">
+                <strong>Three ways to join:</strong> full-time reps, side-hustle deal partners, and experienced closers
+                ready to level up.
+              </p>
+            </div>
+
+            <div class="hero-right">
+              <div class="hero-panel">
+                <div class="hero-panel-inner">
+                  <div class="panel-eyebrow">Fast-Track Activation</div>
+                  <div class="panel-title">Start Earning With Solar in 7–14 Days</div>
+                  <div class="panel-subtitle">
+                    Plug into an existing machine instead of building one from scratch.
+                  </div>
+
+                  <ul class="panel-list">
+                    <li>
+                      <span class="panel-dot"></span>
+                      <span>Plug into an established division recruiting nationwide.</span>
+                    </li>
+                    <li>
+                      <span class="panel-dot"></span>
+                      <span>Access multiple high-paying programs: residential, commercial, and add-ons.</span>
+                    </li>
+                    <li>
+                      <span class="panel-dot"></span>
+                      <span>Get scripts, training, and automation instead of guessing alone.</span>
+                    </li>
+                    <li>
+                      <span class="panel-dot"></span>
+                      <span>Keep your independence. Scale your income. Choose your pace.</span>
+                    </li>
+                  </ul>
+
+                  <div class="panel-footer">
+                    <div class="panel-highlight">Led by CEO &amp; Founder Salvador Castillo</div>
+                    <div>Apply now and step into a national organization that’s designed to grow with you.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY JOIN -->
+      <section id="why">
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">Why Join Sol Solar</div>
+            <h2 class="section-title">A National Division Built for Serious Earners</h2>
+            <p class="section-subtitle">
+              This is more than a “solar job.” You’re stepping into a recruiting engine, AI-powered systems, and a
+              multi-offer platform designed to produce long-term income.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <div class="feature-card">
+              <div class="feature-icon">💰</div>
+              <div class="feature-title">Industry-Leading Commissions</div>
+              <div class="feature-body">
+                Earn <strong>25–50% on residential</strong> and serious payouts on commercial. No franchise fees. No
+                caps. Straight performance, straight rewards.
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">⚙️</div>
+              <div class="feature-title">AI-Powered Sales System</div>
+              <div class="feature-body">
+                We incorporate AI tools, automation, and digital funnels so your time goes to closing deals, building
+                relationships, and scaling your personal income.
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">🚀</div>
+              <div class="feature-title">Multiple Income Streams</div>
+              <div class="feature-body">
+                Solar, batteries, roofing, HVAC, home upgrades, and even commercialized robots. You’re not tied to a
+                single product or a single paycheck.
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <div class="feature-title">Fast Installs &amp; Strong Lenders</div>
+              <div class="feature-body">
+                Reps don’t get paid on promises—they get paid on completed projects. We focus on programs that install
+                efficiently and pay reliably.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NATIONWIDE MAP -->
+      <section id="map">
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">Nationwide Expansion</div>
+            <h2 class="section-title">Growing Across the United States</h2>
+            <p class="section-subtitle">
+              Sol Solar National Recruiting Division is actively onboarding reps across multiple states, with a full
+              50–state vision in motion.
+            </p>
+          </div>
+
+          <div class="map-grid">
+            <div class="map-card">
+              <div class="map-placeholder">
+                Future: interactive U.S. map here showing active and upcoming states. For now, see the state lists on
+                the right.
+              </div>
+            </div>
+
+            <div class="map-lists">
+              <div class="map-list-block">
+                <div class="map-list-title">Active States</div>
+                <div class="map-list-body">
+                  California, Arizona, Nevada, Texas, Florida, Utah, Colorado, New Mexico, North Carolina, Illinois
+                </div>
+              </div>
+
+              <div class="map-list-block">
+                <div class="map-list-title">Opening Next</div>
+                <div class="map-list-body">
+                  Georgia, South Carolina, Virginia, Pennsylvania, Missouri, Wisconsin, Minnesota, Oklahoma, Kansas and
+                  more as the division scales.
+                </div>
+              </div>
+
+              <div class="map-list-block">
+                <div class="map-list-title">Your Location</div>
+                <div class="map-list-body">
+                  Not on the list yet? You can still apply. Remote onboarding and training allow you to plug in from
+                  anywhere in the U.S. as we roll into new territories.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACADEMY -->
+      <section id="academy">
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">Training &amp; Development</div>
+            <h2 class="section-title">The Sol Solar National Sales Academy</h2>
+            <p class="section-subtitle">
+              You don’t have to figure this out alone. The Academy walks you from zero to fully equipped, with modules
+              built from years of real-world sales and leadership.
+            </p>
+          </div>
+
+          <div class="academy">
+            <ul class="academy-list">
+              <li>
+                <div class="academy-index">01</div>
+                <div>Solar fundamentals, programs, and how money is really made in this industry.</div>
+              </li>
+              <li>
+                <div class="academy-index">02</div>
+                <div>High-ticket residential selling with integrity, confidence, and clarity.</div>
+              </li>
+              <li>
+                <div class="academy-index">03</div>
+                <div>Commercial solar basics and how to spot six-figure and seven-figure opportunities.</div>
+              </li>
+              <li>
+                <div class="academy-index">04</div>
+                <div>Zillow cherry-picking and targeted outreach strategies for serious conversion.</div>
+              </li>
+              <li>
+                <div class="academy-index">05</div>
+                <div>Appointment-setting frameworks that work whether you’re in-person or remote.</div>
+              </li>
+              <li>
+                <div class="academy-index">06</div>
+                <div>Robotics and add-on programs that multiply your income per customer.</div>
+              </li>
+              <li>
+                <div class="academy-index">07</div>
+                <div>Deal submission workflows so you can earn even if you just bring the opportunity.</div>
+              </li>
+              <li>
+                <div class="academy-index">08</div>
+                <div>AI tools, automation, and how to let systems carry part of your workload.</div>
+              </li>
+              <li>
+                <div class="academy-index">09</div>
+                <div>Mindset, discipline, and leadership in a fast-moving national organization.</div>
+              </li>
+              <li>
+                <div class="academy-index">10</div>
+                <div>Designing your path to a consistent 6-figure roadmap under Salvador’s guidance.</div>
+              </li>
+            </ul>
+
+            <div class="academy-copy">
+              <p>
+                Once you’re accepted, you’ll get access to Academy content in phases. You won’t be left alone with a PDF
+                and a prayer—you’ll have a guided path, live support, and clear steps for your first 30–90 days.
+              </p>
+              <br />
+              <p>
+                <strong>Experienced reps</strong> can skip ahead and plug straight into higher-level modules and
+                commercial opportunities.
+              </p>
+              <br />
+              <a href="#apply" class="btn btn-gold">Start Academy Access</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WAYS TO JOIN -->
+      <section id="join">
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">Three Ways to Join</div>
+            <h2 class="section-title">Choose the Path That Matches Your Season</h2>
+            <p class="section-subtitle">
+              Whether you want to go all-in, part-time, or simply monetize your relationships, there’s a role inside the
+              Sol Solar National Recruiting Division.
+            </p>
+          </div>
+
+          <div class="join-grid">
+            <div class="join-card">
+              <div>
+                <div class="join-eyebrow">Track 1</div>
+                <div class="join-title">Licensed Solar / HIS Reps</div>
+                <div class="join-body">
+                  Already licensed in solar or home improvement? You can plug in quickly, access better programs, and
+                  expand into more states through a national structure.
+                </div>
+              </div>
+              <a href="#apply" class="btn btn-outline btn-sm">Apply as Licensed Rep</a>
+            </div>
+
+            <div class="join-card">
+              <div>
+                <div class="join-eyebrow">Track 2</div>
+                <div class="join-title">Door-to-Door Sales Pros</div>
+                <div class="join-body">
+                  Pest control, alarms, internet, cable, roofing, or home security? Your skills transfer directly into
+                  higher-paying solar and home upgrade opportunities.
+                </div>
+              </div>
+              <a href="#apply" class="btn btn-outline btn-sm">Apply as D2D Rep</a>
+            </div>
+
+            <div class="join-card">
+              <div>
+                <div class="join-eyebrow">Track 3</div>
+                <div class="join-title">Deal Submitters &amp; Connectors</div>
+                <div class="join-body">
+                  Simply know people who need solar or have commercial property? Bring the opportunity, let the team do
+                  the heavy lifting, and get paid when it closes.
+                </div>
+              </div>
+              <a href="#apply" class="btn btn-outline btn-sm">Apply as Deal Partner</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section>
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">What Reps Are Saying</div>
+            <h2 class="section-title">Built for People Who Want to Win</h2>
+            <p class="section-subtitle">
+              The environment, systems, and leadership inside this division are designed to create momentum—not confusion.
+            </p>
+          </div>
+
+          <div class="testimonials">
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                “I closed my first solar deal under Salvador’s guidance in under two weeks. The scripts, the support, and
+                the structure made everything feel clear instead of chaotic.”
+              </div>
+              <div class="testimonial-name">JESSE M. &mdash; CALIFORNIA</div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                “I’ve sold in multiple industries. These commissions and this culture are different. You actually feel
+                like you’re part of a serious, national operation.”
+              </div>
+              <div class="testimonial-name">LAILA R. &mdash; TEXAS</div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                “I started on the side as a deal submitter while working another job. One good commercial referral turned
+                into a payout that changed my year.”
+              </div>
+              <div class="testimonial-name">DAVID S. &mdash; NEVADA</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SALVADOR -->
+      <section id="about">
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">Leadership</div>
+            <h2 class="section-title">Meet Salvador Castillo</h2>
+            <p class="section-subtitle">
+              A founder who’s lived in the field, knocked the doors, built the teams, and now focuses on systems,
+              leadership, and national expansion.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-photo">
+              Future photo of Salvador here. Until then, this badge represents the
+              <strong>Sol Solar National Recruiting Division</strong> and the standard of leadership behind it.
+            </div>
+
+            <div class="about-text">
+              <p>
+                <strong>Salvador Castillo</strong> is the founder of Sol Solar Solutions LLC and the Sol Solar National
+                Recruiting Division. With years of experience in door-to-door sales, solar, automation, and robotics, he
+                understands both the grind and the opportunity in this industry.
+              </p>
+              <br />
+              <p>
+                Instead of building just another small sales team, Salvador’s vision is to create a <strong>national
+                recruiting engine</strong> that lifts up independent reps, closers, openers, and deal partners—giving
+                them structure, support, and a path to serious income.
+              </p>
+              <br />
+              <p>
+                If you’re tired of chaos, underpaying programs, or trying to figure everything out alone, this division
+                was built so you can plug into something larger while still maintaining your independence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- APPLY & CONTACT -->
+      <section id="contact">
+        <div class="wrapper">
+          <div class="section-header">
+            <div class="section-eyebrow">Next Step</div>
+            <h2 class="section-title">Apply, Connect, and Activate</h2>
+            <p class="section-subtitle">
+              You don’t need to be perfect to start. You just need to be serious about building something better than a
+              paycheck-to-paycheck job.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-title">WhatsApp</div>
+              <div class="contact-body">
+                Join the Sol Solar National Recruiting Division WhatsApp to connect, get updates, and ask questions.
+              </div>
+              <a
+                href="https://wa.me/19495915731"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold btn-sm"
+              >
+                Join WhatsApp
+              </a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-title">Schedule a Call</div>
+              <div class="contact-body">
+                Talk directly with Salvador about your background, goals, and where you might fit inside the division.
+              </div>
+              <a
+                href="https://calendly.com/salvadorcastillo2020/30m"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Book on Calendly
+              </a>
+            </div>
+
+            <div class="contact-card" id="apply">
+              <div class="contact-title">Apply by Email</div>
+              <div class="contact-body">
+                Send a short intro with your sales experience, location, and whether you’re licensed or new to solar.
+              </div>
+              <a
+                href="mailto:solsolarsolutions@icloud.com?subject=Sol%20Solar%20National%20Recruiting%20Division%20Application"
+                class="btn btn-outline btn-sm"
+              >
+                Email Application
+              </a>
+            </div>
+          </div>
+
+          <div class="cta-banner">
+            <div>
+              <div class="cta-text-main">Ready to begin your solar career or level up where you are?</div>
+              <div class="cta-text-sub">
+                Join a national recruiting division that’s designed for winners, not spectators.
+              </div>
+            </div>
+
+            <div class="cta-actions">
+              <a href="#apply" class="btn btn-gold">Apply Now</a>
+              <a
+                href="https://wa.me/19495915731"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+              >
+                Join via WhatsApp
+              </a>
+              <a
+                href="https://calendly.com/salvadorcastillo2020/30m"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Schedule a Call
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrapper">
+        <div class="footer-inner">
+          <div>
+            &copy; <span id="year"></span> Sol Solar Solutions LLC &mdash; Sol Solar National Recruiting Division. All
+            rights reserved.
+          </div>
+          <div>Built for nationwide expansion, AI-powered recruiting, and long-term solar careers.</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Set year automatically
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
